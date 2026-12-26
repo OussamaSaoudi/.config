@@ -20,10 +20,9 @@ yabai -m config mouse_follows_focus on
 yabai -m config mouse_modifier alt
 yabai -m config mouse_action1 move
 yabai -m config mouse_action2 resize
-yabai -m mouse_drop_action swap
+yabai -m config mouse_drop_action swap
 
 # Applications to disable window managment for
-yabai -m rule --add app=Emacs manage=on
 yabai -m rule --add app="^System Settings$" manage=off
 yabai -m rule --add app="^1Password 7$" manage=off
 yabai -m rule --add app="^Adobe Creative Cloud$" manage=off
